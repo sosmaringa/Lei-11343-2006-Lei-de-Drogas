@@ -1,5 +1,7 @@
 # Lei nº 11.343, de 2006 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 11.343, de 23 de agosto de 2006 (Lei de Drogas — institui o Sistema Nacional de Políticas Públicas sobre Drogas — Sisnad; prescreve medidas de prevenção, atenção e reinserção social; estabelece normas de repressão à produção não autorizada e ao tráfico ilícito de drogas; define crimes) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-11343-2006-Lei-de-Drogas/
